@@ -1,0 +1,2 @@
+[functions.money-map-auth]
+verify_jwt = false

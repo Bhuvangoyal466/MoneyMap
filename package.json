@@ -1,0 +1,1 @@
+{"name":"money-map-web","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build && node offline.js","test":"node --test tests/*.js"},"dependencies":{"react":"^19.2.0","react-dom":"^19.2.0","lucide-react":"^0.468.0","@supabase/supabase-js":"^2.95.0"},"devDependencies":{"vite":"^8.0.0","@electric-sql/pglite":"^0.3.14"}}
