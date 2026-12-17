@@ -13,6 +13,10 @@ Upload the contents of this folder to your GitHub repository, keeping package.js
 ## Daily tracking
 Overview offers a prefilled ₹250 Food / UPI entry and a Salary credit shortcut. Select Monthly or Yearly, navigate periods or tap a spending category. Open a transaction to edit its category, amount, method, direction or date, or delete it. Data offers CSV export and a JSON merge backup for transactions, groups, shares and settlements. Backups include participant names and read-only roles. Store exports privately.
 
+Tick Repeat every month on a transaction, or use the Monthly rent shortcut. When the next one falls due, Overview lists it for you to review and add; nothing is added automatically. Stop it from that list, or untick the box on the latest entry.
+
+New transactions reuse the type, category and method of the last entry with the same merchant or note. The Ledger filters by date range, category and method, and shows totals for the matching rows.
+
 ## Splitting a bill
 Choose Splits → Create group and include all names, including yours. Add a shared bill or copy a personal expense; choose the payer and equal or exact shares among the participating members. Copies are snapshots and do not change your personal totals. Equal splits distribute leftover paise in member order. Record partial or full repayments under Who owes whom. Undoing a settlement recalculates balances.
 
